@@ -5,3 +5,4 @@ Welcome to the stginga wiki!
 * GitHub
 * PyPi
 * astroconda
+* Zenodo
