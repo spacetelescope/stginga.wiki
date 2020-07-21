@@ -18,7 +18,10 @@
 9. `git push <remote> X.Y.Z` (replace `<remote>` with remote name that points to this repo)
 10. Add new change log entry for next release, add, and commit it.
 11. `git push origin master`
-12. Edit release tag on GitHub to add change log and publish release.
+12. `git checkout stable`
+13. `git reset --hard <version>`
+14. `git push upstream stable --force`
+15. Edit release tag on GitHub to add change log and publish release.
 
 # How to release on PyPI
 
