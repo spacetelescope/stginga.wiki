@@ -3,6 +3,7 @@
 * GitHub
 * PyPI
 * astroconda
+* conda-forge
 * Zenodo
 
 # How to release on GitHub
