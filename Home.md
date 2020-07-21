@@ -8,21 +8,20 @@
 
 # How to release on GitHub
 
-1. `pip install pep517 --upgrade`
-2. Grab latest code from `master`
-3. Grab all the tags from this repo
-4. Make sure you are on the branch that you intend to release from
-5. Check `git status` (must be clean) and `git log` (must contain correct history)
-6. Finalize release date on change log, add, and commit it.
-7. `git clean -xdf`
-8. `git tag -s "X.Y.Z" -m "Tagging version X.Y.Z"` (replace `X.Y.Z` with real version number)
-9. `git push <remote> X.Y.Z` (replace `<remote>` with remote name that points to this repo)
-10. Add new change log entry for next release, add, and commit it.
-11. `git push <remote> master`
-12. `git checkout stable`
-13. `git reset --hard <version>`
-14. `git push <remote> stable --force`
-15. Edit release tag on GitHub to add change log and publish release.
+1. Grab latest code from `master`
+2. Grab all the tags from this repo
+3. Make sure you are on the branch that you intend to release from
+4. Check `git status` (must be clean) and `git log` (must contain correct history)
+5. Finalize release date on change log, add, and commit it.
+6. `git clean -xdf`
+7. `git tag -s "X.Y.Z" -m "Tagging version X.Y.Z"` (replace `X.Y.Z` with real version number)
+8. `git push <remote> X.Y.Z` (replace `<remote>` with remote name that points to this repo)
+9. Add new change log entry for next release, add, and commit it.
+10. `git push <remote> master`
+11. `git checkout stable`
+12. `git reset --hard <version>`
+13. `git push <remote> stable --force`
+14. Edit release tag on GitHub to add change log and publish release.
 
 # How to release on PyPI
 
