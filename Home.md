@@ -1,7 +1,7 @@
 # Where to release
 
 * GitHub
-* PyPi
+* PyPI
 * astroconda
 * Zenodo
 
