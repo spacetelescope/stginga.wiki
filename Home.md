@@ -31,5 +31,5 @@ Check the logs under Actions. This should be done automatically when a GitHub Re
 
 * Open a PR on `astroconda/astroconda-contrib` to update recipe. Bump Ginga there too if needed.
 * Wait for a notification from `conda-forge` feedstock, review its PR, fix (if needed), and merge.
-* Check Zenodo page to make sure GitHub webhook pushed the release there (URL?).
+* Check Zenodo page to make sure GitHub webhook pushed the release there (https://doi.org/10.5281/zenodo.4927189).
 * Check https://readthedocs.org/projects/stginga/builds/
