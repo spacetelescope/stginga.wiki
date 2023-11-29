@@ -1,10 +1,9 @@
 # Where to release
 
 * GitHub
-* PyPI
-* astroconda
-* conda-forge
-* Zenodo
+* PyPI (picks up automatically from GitHub Release)
+* conda-forge (picks up automatically from PyPI)
+* Zenodo (picks up automatically from GitHub Release)
 
 # How to release on GitHub
 
